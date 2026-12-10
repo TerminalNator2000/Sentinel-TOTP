@@ -313,9 +313,10 @@ The test suite verifies:
 
 ---
 
-## Security Disclosures
+## Security Disclosures & White Paper
 
-Please do **not** open a public GitHub issue for security vulnerabilities. See [SECURITY.md](SECURITY.md) for private disclosure instructions.
+- **White Paper:** Read [*The Gates We Closed*](docs/WHITEPAPER.md) for the full threat model, bypass taxonomy, and audit-backed defense architecture behind Sentinel TOTP.
+- **Security Disclosures:** Please do **not** open a public GitHub issue for security vulnerabilities. See [SECURITY.md](SECURITY.md) for private disclosure instructions.
 
 ## License
 
